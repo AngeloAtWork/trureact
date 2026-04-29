@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 
@@ -33,7 +34,12 @@ const Index = () => {
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-background via-background to-muted">
       <div className="w-full max-w-md px-6">
         <div className="rounded-2xl border bg-card p-6 shadow-elegant animate-in fade-in zoom-in duration-500">
-          <h1 className="mb-6 text-2xl font-bold text-center">Todo List</h1>
+          <div className="flex justify-between items-center mb-6">
+            <h1 className="text-2xl font-bold">Todo List</h1>
+            <Link to="/pomodoro">
+              <Button variant="outline" size="sm">Pomodoro Timer</Button>
+            </Link>
+          </div>
           <div className="flex gap-2 mb-4">
             <Input
               value={inputValue}
